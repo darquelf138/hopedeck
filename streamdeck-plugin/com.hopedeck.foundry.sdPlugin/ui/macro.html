@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+	<head lang="en">
+		<meta charset="utf-8" />
+		<title>Run Macro</title>
+		<script src="https://sdpi-components.dev/releases/v4/sdpi-components.js"></script>
+		<style>.hint{font-size:11px;opacity:.7;margin:4px 12px 10px;line-height:1.35}</style>
+	</head>
+	<body>
+		<sdpi-item label="Macro name">
+			<sdpi-textfield setting="macroName" placeholder="Exactly as it appears in Foundry"></sdpi-textfield>
+		</sdpi-item>
+		<sdpi-item label="Key label">
+			<sdpi-textfield setting="label" placeholder="Optional, shorter name"></sdpi-textfield>
+		</sdpi-item>
+
+		<details>
+			<summary>Connection</summary>
+			<sdpi-item label="Port">
+				<sdpi-textfield setting="port" global placeholder="41780" pattern="[0-9]{4,5}"></sdpi-textfield>
+			</sdpi-item>
+			<p class="hint">Shared by every HopeDeck key. If you change it, set the same port in Foundry: Game Settings → HopeDeck.</p>
+		</details>
+	</body>
+</html>

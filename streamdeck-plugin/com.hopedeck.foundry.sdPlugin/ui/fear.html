@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+	<head lang="en">
+		<meta charset="utf-8" />
+		<title>Fear</title>
+		<script src="https://sdpi-components.dev/releases/v4/sdpi-components.js"></script>
+		<style>.hint{font-size:11px;opacity:.7;margin:4px 12px 10px;line-height:1.35}</style>
+	</head>
+	<body>
+		<sdpi-item label="Tap to">
+			<sdpi-select setting="mode" default="gain">
+				<option value="gain">Gain Fear (hold to spend)</option>
+				<option value="spend">Spend Fear (hold to gain)</option>
+			</sdpi-select>
+		</sdpi-item>
+		<sdpi-item label="Amount">
+			<sdpi-range setting="step" min="1" max="4" step="1" default="1" showlabels></sdpi-range>
+		</sdpi-item>
+		<p class="hint">Want both on the deck? Put two Fear keys side by side, one gaining and one spending.</p>
+
+		<details>
+			<summary>Connection</summary>
+			<sdpi-item label="Port">
+				<sdpi-textfield setting="port" global placeholder="41780" pattern="[0-9]{4,5}"></sdpi-textfield>
+			</sdpi-item>
+			<p class="hint">Shared by every HopeDeck key. If you change it, set the same port in Foundry: Game Settings → HopeDeck.</p>
+		</details>
+	</body>
+</html>

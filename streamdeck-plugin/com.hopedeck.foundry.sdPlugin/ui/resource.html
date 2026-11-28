@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+	<head lang="en">
+		<meta charset="utf-8" />
+		<title>HP / Stress / Hope</title>
+		<script src="https://sdpi-components.dev/releases/v4/sdpi-components.js"></script>
+		<style>.hint{font-size:11px;opacity:.7;margin:4px 12px 10px;line-height:1.35}</style>
+	</head>
+	<body>
+		<sdpi-item label="Track">
+			<sdpi-select setting="resource" default="hitPoints">
+				<option value="hitPoints">Hit Points</option>
+				<option value="stress">Stress</option>
+				<option value="hope">Hope (player characters)</option>
+			</sdpi-select>
+		</sdpi-item>
+		<sdpi-item label="Amount">
+			<sdpi-range setting="step" min="1" max="3" step="1" default="1" showlabels></sdpi-range>
+		</sdpi-item>
+		<p class="hint">Works on whatever tokens you have selected. Tap marks, hold clears. Select a whole pack of minions and they all take it.</p>
+
+		<details>
+			<summary>Connection</summary>
+			<sdpi-item label="Port">
+				<sdpi-textfield setting="port" global placeholder="41780" pattern="[0-9]{4,5}"></sdpi-textfield>
+			</sdpi-item>
+			<p class="hint">Shared by every HopeDeck key. If you change it, set the same port in Foundry: Game Settings → HopeDeck.</p>
+		</details>
+	</body>
+</html>

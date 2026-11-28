@@ -1,0 +1,23 @@
+{
+  "name": "hopedeck-streamdeck",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c -w --watch.onEnd=\"streamdeck restart com.hopedeck.foundry\"",
+    "validate": "streamdeck validate com.hopedeck.foundry.sdPlugin",
+    "pack": "streamdeck pack com.hopedeck.foundry.sdPlugin --output dist --force"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^3.0.6",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.10.5",
+    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^1.0.2",
+    "rollup": "^4.68.9"
+  }
+}

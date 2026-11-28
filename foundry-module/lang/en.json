@@ -1,0 +1,13 @@
+{
+  "HOPEDECK.Settings.Enabled.Name": "Connect to Stream Deck",
+  "HOPEDECK.Settings.Enabled.Hint": "Turn this on in the browser that sits next to your Stream Deck. It's per-browser, so players won't connect unless they turn it on themselves.",
+  "HOPEDECK.Settings.Port.Name": "Stream Deck port",
+  "HOPEDECK.Settings.Port.Hint": "Only change this if you changed it in the Stream Deck plugin too. Default 41780.",
+  "HOPEDECK.Notify.Connected": "HopeDeck: Stream Deck connected.",
+  "HOPEDECK.Notify.NoSystem": "HopeDeck: this game system isn't supported yet, so the Stream Deck will stay idle.",
+  "HOPEDECK.Notify.NoCombat": "HopeDeck: there's no active encounter.",
+  "HOPEDECK.Notify.NoToken": "HopeDeck: select a token first.",
+  "HOPEDECK.Notify.NotInCombat": "HopeDeck: that token isn't in the encounter.",
+  "HOPEDECK.Notify.NoMacro": "HopeDeck: couldn't find a macro called \"{name}\".",
+  "HOPEDECK.Notify.GMOnly": "HopeDeck: only the GM can do that."
+}
