@@ -9,12 +9,23 @@
   "Icon": "imgs/plugin/marketplace",
   "CodePath": "bin/plugin.js",
   "SDKVersion": 3,
-  "Software": { "MinimumVersion": "7.1" },
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
   "OS": [
-    { "Platform": "mac", "MinimumVersion": "12" },
-    { "Platform": "windows", "MinimumVersion": "10" }
+    {
+      "Platform": "mac",
+      "MinimumVersion": "12"
+    },
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
   ],
-  "Nodejs": { "Version": "20", "Debug": "enabled" },
+  "Nodejs": {
+    "Version": "20",
+    "Debug": "enabled"
+  },
   "Actions": [
     {
       "Name": "Fear",
@@ -22,12 +33,23 @@
       "Icon": "imgs/actions/fear",
       "Tooltip": "Shows the GM's Fear. Tap to gain one, hold to spend one (or flip it in settings).",
       "PropertyInspectorPath": "ui/fear.html",
-      "Controllers": ["Keypad", "Encoder"],
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
       "Encoder": {
         "layout": "$B1",
-        "TriggerDescription": { "Rotate": "Gain / spend Fear", "Push": "Tap action" }
+        "TriggerDescription": {
+          "Rotate": "Gain / spend Fear",
+          "Push": "Tap action"
+        }
       },
-      "States": [{ "Image": "imgs/actions/fear", "ShowTitle": false }]
+      "States": [
+        {
+          "Image": "imgs/actions/fear",
+          "ShowTitle": false
+        }
+      ]
     },
     {
       "Name": "Countdown",
@@ -35,12 +57,23 @@
       "Icon": "imgs/actions/countdown",
       "Tooltip": "One Daggerheart countdown. Tap to tick it down, hold to reset it.",
       "PropertyInspectorPath": "ui/countdown.html",
-      "Controllers": ["Keypad", "Encoder"],
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
       "Encoder": {
         "layout": "$B1",
-        "TriggerDescription": { "Rotate": "Move the countdown", "Push": "Tick" }
+        "TriggerDescription": {
+          "Rotate": "Move the countdown",
+          "Push": "Tick"
+        }
       },
-      "States": [{ "Image": "imgs/actions/countdown", "ShowTitle": false }]
+      "States": [
+        {
+          "Image": "imgs/actions/countdown",
+          "ShowTitle": false
+        }
+      ]
     },
     {
       "Name": "Spotlight",
@@ -48,8 +81,15 @@
       "Icon": "imgs/actions/spotlight",
       "Tooltip": "Pass the spotlight: to the selected token, to the next player who asked, or back to the GM.",
       "PropertyInspectorPath": "ui/spotlight.html",
-      "Controllers": ["Keypad"],
-      "States": [{ "Image": "imgs/actions/spotlight", "ShowTitle": false }]
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/actions/spotlight",
+          "ShowTitle": false
+        }
+      ]
     },
     {
       "Name": "HP / Stress / Hope",
@@ -57,12 +97,23 @@
       "Icon": "imgs/actions/resource",
       "Tooltip": "Mark HP, Stress or Hope on the selected token(s). Tap marks one, hold clears one.",
       "PropertyInspectorPath": "ui/resource.html",
-      "Controllers": ["Keypad", "Encoder"],
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
       "Encoder": {
         "layout": "$B1",
-        "TriggerDescription": { "Rotate": "Mark / clear", "Push": "Mark one" }
+        "TriggerDescription": {
+          "Rotate": "Mark / clear",
+          "Push": "Mark one"
+        }
       },
-      "States": [{ "Image": "imgs/actions/resource", "ShowTitle": false }]
+      "States": [
+        {
+          "Image": "imgs/actions/resource",
+          "ShowTitle": false
+        }
+      ]
     },
     {
       "Name": "Run Macro",
@@ -70,8 +121,15 @@
       "Icon": "imgs/actions/macro",
       "Tooltip": "Run a Foundry macro by name: scene changes, sound cues, anything.",
       "PropertyInspectorPath": "ui/macro.html",
-      "Controllers": ["Keypad"],
-      "States": [{ "Image": "imgs/actions/macro", "ShowTitle": false }]
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "imgs/actions/macro",
+          "ShowTitle": false
+        }
+      ]
     }
   ]
 }
